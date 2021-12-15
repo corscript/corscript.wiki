@@ -1,4 +1,4 @@
 Corscript wiki
 
 useful pages
-- [Installation]()
+- [Installation](https://github.com/corscript/corscript/wiki/Installation)
