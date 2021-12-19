@@ -1,7 +1,7 @@
 # print
 print displays **arg1**
 ## Known drawbacks
-Print can only print one word. This will be fixed in a later version
+There are no known drawbacks to print. If you find one, file an issue
 ## Under the hood
 Print runs the python print command
 # printv
